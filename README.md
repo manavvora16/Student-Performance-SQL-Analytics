@@ -9,7 +9,7 @@ The system features a normalized database architecture, automated Python-based d
 
 ### 1. Robust Data Pipeline
 * **Automated Validation:** A custom Python script (`data_validation.py`) utilizes **Pandas** to perform pre-ingestion checks. It detects `NULL` values, empty strings, and hidden whitespace anomalies to ensure 100% data integrity before SQL import.
-* **Normalization:** Raw data was restructured into a **3NF (Third Normal Form)** schema, separating demographic data (`Students` table) from performance metrics (`Marks` table) to eliminate redundancy.
+* **Normalization:** Raw data was restructured into separate entity and fact tables, isolating student demographic data (Students) from performance metrics (Marks) to reduce redundancy and support efficient analytical querying.
 
 ### 2. Advanced SQL Analysis
 * **Anomaly Detection:** Utilized **CTEs (Common Table Expressions)** to isolate the "High Effort / Low Yield" quadrant of the population.
